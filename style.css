@@ -1,0 +1,19 @@
+img {
+    width: 300px;
+    border-radius: 25px;
+}
+
+body {
+    text-align: center;
+    font-family: 'monospace';
+    background-color: rgb(255, 206, 213);
+    color:rgb(96, 63, 38);
+}
+
+.box{
+    margin: auto;
+    width: 600px;
+    background-color: rgb(255, 243, 228);
+    padding: 20px;
+    border-radius: 25px;
+}
